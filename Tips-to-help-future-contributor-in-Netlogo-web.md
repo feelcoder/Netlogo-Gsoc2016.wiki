@@ -22,6 +22,12 @@ After the script has finish executing launch SBT by running `./sbt`.
 
 ##Changes in the Tortoise Repository
 ###Get new Tortoise version
-You have made changes in the Tortoise repository and you want to run and visualize what you implementation does. In order to this:
+You have made changes in the Tortoise repository and you want to run and visualize what you implementation does. In order to this:  
+* Launch the SBT command as explained above.
+* Run `publishLocalVersioned netLogoWeb`.
+* Run `publishLocalVersioned tortoiseJVM`.  
+This will publish the two Tortoise `.jar`s to your local `.jar` repository `(in ~/.ivy2)`, which will help do test.
+
+
   
  
