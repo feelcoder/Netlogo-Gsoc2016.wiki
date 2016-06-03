@@ -6,3 +6,8 @@ Contributing in Netlogo and in Netlogo Web is interesting and fun.If you want to
 The main technology used in Netlogo web is `JavaScript` and `Scala`.  
 
 ##Cloning
+There are two repositories that you need to clone in order to start contributing in Netlogo web that is [Galapagos](https://github.com/NetLogo/Galapagos/) which is the client side of the application and the server side called [Tortoise](https://github.com/NetLogo/Tortoise/). You can have more information form [here](https://github.com/NetLogo/NetLogo/wiki/NetLogo-Web#development).  
+So in order to contribute fork those two repositories and clone them.  
+
+##Building and Running Galapagos
+Move to your local repository using your terminal, run thee command `sbt` and after it has successfully finish, launch the application using `run <port number>`. The default port number is `port 9000` 
