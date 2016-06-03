@@ -15,7 +15,10 @@ Move to your local repository using your terminal, run thee command `sbt` and af
 ##Building Tortoise
 Move to your local repository, fron your terminal run `./nightly.sh` to initialise your repository. This script runs on Travis and it might take time for it to completely run test, So can stop the execution after `10 minutes`, its up to you if you want it to completely run.  
 After the script has finish executing launch SBT by running `./sbt`.  
-**Note:** Run `./sbt` and **NOT** `sbt`
+**Note:**   
+* Run `./sbt` and **NOT** `sbt`
+* Make sure you have ownership to your local Tortoise repository.
+.. * If not run `sudo chown <your username> -R to have omnership 
 
 
 ##Changes in the Tortoise Repository  
