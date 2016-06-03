@@ -17,9 +17,11 @@ Move to your local repository, fron your terminal run `./nightly.sh` to initiali
 After the script has finish executing launch SBT by running `./sbt`.  
 **Note:**   
 * Run `./sbt` and **NOT** `sbt`
-* Make sure you have ownership to your local Tortoise repository.
-.. * If not run `sudo chown <your username> -R to have omnership 
+* Make sure you have ownership to your local Tortoise repository.  
+* If not run `sudo chown <your username> -R` to have ownership.  
 
-
-##Changes in the Tortoise Repository  
+##Changes in the Tortoise Repository
+###Get new Tortoise version
+You have made changes in the Tortoise repository and you want to run and visualize what you implementation does. In order to this:
+  
  
