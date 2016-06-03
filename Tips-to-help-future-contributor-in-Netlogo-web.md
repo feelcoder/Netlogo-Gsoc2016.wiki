@@ -10,4 +10,7 @@ There are two repositories that you need to clone in order to start contributing
 So in order to contribute fork those two repositories and clone them.  
 
 ##Building and Running Galapagos
-Move to your local repository using your terminal, run thee command `sbt` and after it has successfully finish, launch the application using `run <port number>`. The default port number is `port 9000` 
+Move to your local repository using your terminal, run thee command `sbt` and after it has successfully finish, launch the application using `run <port number>`. The default port number is `port 9000`
+
+##Changes in the Tortoise Repository  
+ 
